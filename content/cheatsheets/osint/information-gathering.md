@@ -43,6 +43,7 @@ seo:
 |            | [Pic2Map (exif geolocation)](https://www.pic2map.com/) |
 |            | [Metadata Remover Viewer (browser-local EXIF/IPTC/XMP)](https://metadataremover.ai/metadata-viewer) |
 | Username   | [DeHashed](https://dehashed.com/search)                |
+|            | [UserSearch](https://usersearch.com/) — username, email and phone lookups across public and premium sources. Some username searches need no account; full access requires an account and premium data is paid. |
 |            | [BreachDirectory](https://breachdirectory.org/)        |
 |            | [IntelX](https://intelx.io/)                           |
 |            | [LeakLookup](https://leak-lookup.com/search)           |
